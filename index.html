@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Food Delivery System</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #111;
+            color: #fff;
+            text-align: center;
+            padding: 40px;
+        }
+
+        h1 {
+            color: #ff9800;
+        }
+
+        .box {
+            background: #1e1e1e;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px auto;
+            max-width: 600px;
+            box-shadow: 0 0 10px rgba(255, 152, 0, 0.3);
+        }
+
+        button {
+            padding: 10px 20px;
+            background: #ff9800;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background: #e68900;
+        }
+
+        pre {
+            text-align: left;
+            background: #000;
+            padding: 15px;
+            border-radius: 8px;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>🍔 Online Food Delivery System</h1>
+
+    <div class="box">
+        <h2>📌 Project Overview</h2>
+        <p>
+            This project simulates an online food delivery system using Java and OOP concepts.
+            Users can select food items, specify quantities, and get a complete bill including tax and delivery charges.
+        </p>
+    </div>
+
+    <div class="box">
+        <h2>⚙️ Features</h2>
+        <ul style="text-align:left;">
+            <li>Multiple food items</li>
+            <li>Order selection with quantity</li>
+            <li>Automatic billing</li>
+            <li>Tax (5%) calculation</li>
+            <li>Delivery charge logic</li>
+        </ul>
+    </div>
+
+    <div class="box">
+        <h2>🧠 Sample Output</h2>
+        <pre>
+Burger x2 = ₹200
+Pizza x1 = ₹300
+
+Subtotal: ₹500
+Delivery: ₹0
+Tax: ₹25
+Total: ₹525
+        </pre>
+    </div>
+
+    <div class="box">
+        <h2>💻 Source Code</h2>
+        <p>Click below to view the Java implementation:</p>
+        <button onclick="showCode()">Show Code</button>
+        <pre id="codeBlock" style="display:none;">
+// Your Java code goes here (paste your Main.java code)
+        </pre>
+    </div>
+
+    <script>
+        function showCode() {
+            document.getElementById("codeBlock").style.display = "block";
+        }
+    </script>
+
+</body>
+</html>
